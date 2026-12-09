@@ -54,7 +54,7 @@ then push. the next person or agent starts from that report
 
 ## commands for this repo
 
-- no format or test command was found in this repo. add the commands here when the repo gets them
+- no format or test command was found in the files this list is built from (package and build files, ci files, scripts and installers, bin/gate, the README). other docs may name some: check before you start, and add them here
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
 
 ## when to stop and ask
